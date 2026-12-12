@@ -1,0 +1,26 @@
+{
+  "name": "devhire-lab3-scss-architecture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DevHire \u2014 Lab 3: SCSS 7-1 Architecture, Mixins, Functions & Responsive Grid (Variant 09)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint:js": "eslint src",
+    "lint:css": "stylelint \"src/scss/**/*.scss\"",
+    "lint": "npm run lint:js && npm run lint:css"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.19.0",
+    "ejs": "^3.1.10",
+    "eslint": "^9.19.0",
+    "globals": "^15.14.0",
+    "sass": "^1.83.4",
+    "stylelint": "^16.14.1",
+    "stylelint-config-standard-scss": "^14.0.0",
+    "stylelint-order": "^6.0.4",
+    "vite": "^6.1.0"
+  }
+}
